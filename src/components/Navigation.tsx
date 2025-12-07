@@ -83,7 +83,7 @@ const Navigation = () => {
 </div>
 
               <div className="gradient-text font-bold text-xl">
-                EmpowerHer
+                NURA-Women Empowerment Platform
               </div>
             </div>
             
@@ -163,7 +163,7 @@ const Navigation = () => {
 </div>
 
               <div className="gradient-text font-bold text-lg">
-                EmpowerHer
+                Nura
               </div>
             </div>
             <button

@@ -43,7 +43,7 @@ const Index = () => {
           {/* Header */}
           <div className="text-center mb-8 md:mb-12">
             <h1 className="text-4xl md:text-5xl lg:text-7xl font-bold mb-3 md:mb-4 gradient-text fade-in">
-              EmpowerHer
+              NURA- Women Empowerment
             </h1>
             <p className="text-base md:text-lg lg:text-xl text-muted-foreground mb-8 md:mb-8 slide-up px-4">
               Your comprehensive platform for safety, wellness, learning, and community support
